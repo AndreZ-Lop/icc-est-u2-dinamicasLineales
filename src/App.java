@@ -9,7 +9,7 @@ public class App {
         runQueue(); 
         runStack(); 
         System.out.println(Ejercicio1.invertString("COMPUTACION"));
-
+        System.out.println(Ejercicio2.esPalindromo("OSO"));
     }
 
     private static void runStack() {
